@@ -1,8 +1,7 @@
-
 {
-  "version": "1.3.0",
-  "versionCode": 4,
+  "version": "1.4.0",
+  "versionCode": 5,
   "minimumVersion": "1.0.0",
-  "androidApkUrl": "https://github.com/abhijitsinha515-glitch/viral-hunter-updates/releases/download/v1.3.0/viral-hunter-v1.3.0.apk",
-  "releaseNotes": "Automatic update and API settings retention testing."
+  "androidApkUrl": "https://github.com/abhijitsinha515-glitch/viral-hunter-updates/releases/download/v1.4.0/viral-hunter-v1.4.0.apk",
+  "releaseNotes": "Advanced Video Editor, Country and Category Filters, Auto Refresh, Video Crop, Speed Control, Custom Text, Watermark and MP4 Export."
 }
