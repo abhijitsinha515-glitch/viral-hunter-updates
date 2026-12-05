@@ -1,8 +1,7 @@
-
 {
-  "version": "1.6.0",
-  "versionCode": 7,
+  "version": "1.7.0",
+  "versionCode": 8,
   "minimumVersion": "1.0.0",
-  "androidApkUrl": "https://github.com/abhijitsinha515-glitch/viral-hunter-updates/releases/download/v1.6.0/viral-hunter-v1.6.0.apk",
-  "releaseNotes": "New premium neon green logo, new branded splash screen, fixed Android launcher resources and improved branding."
+  "androidApkUrl": "https://github.com/abhijitsinha515-glitch/viral-hunter-updates/releases/download/v1.7.0/viral-hunter-v1.7.0.apk",
+  "releaseNotes": "Growth Analytics, Views History Graph, Hashtag Generator, Video Title Generator, Description Generator and Trending Alerts Panel."
 }
